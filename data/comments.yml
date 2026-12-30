@@ -233,3 +233,22 @@
     "alternative list" too.. god bless thank you for your work goattester
   issue_number: 36
   timestamp: 2026-09-28T23:04:02.000Z
+- author: jamieklausen998
+  avatar: https://avatars.githubusercontent.com/u/369817938?v=4
+  title: Neat GitHub-Issues guestbook and browser experiments
+  content: >-
+    Glad the server / static guestbook pipeline is humming again—turning GitHub
+    Issues with a `comment` label into a lightweight static guestbook page is
+    still one of the cleanest low-maintenance tricks on GitHub Pages. Spent a
+    few minutes poking around the particle demos and older JS experiments here
+    too; it is refreshing to see small web toys that load instantly with zero
+    framework bloat.
+
+
+    Lately I have been bookmarking small browser utilities that follow that same
+    "do one visual thing right in the tab" philosophy, from quick canvas
+    sandboxes to [face analysis AI](https://facestats.app/) tools for checking
+    portrait proportions without installing anything heavy. Thanks for keeping
+    this archive and guestbook online!
+  issue_number: 37
+  timestamp: 2026-12-30T13:22:29.000Z
